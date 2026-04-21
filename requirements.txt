@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-dotenv
+azure-storage-blob
+pdfplumber 
+camelot-py[cv]
+openai
+azure-search-documents
+pydantic-settings
